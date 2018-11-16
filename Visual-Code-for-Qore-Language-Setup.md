@@ -6,9 +6,9 @@ The presence of Qore is not mandatory if you disable the `Qore: Use QLS` option 
 
 ### MS Windows
 
-1. You need to download a Qore Windows Build. For now we have special builds of Qore for MS Windows/vscode editor located at:
+1. You need to download a Qore Windows Build (64 bit). For now we have special builds of Qore for MS Windows/vscode editor located at:
    https://github.com/qorelanguage/qore-vscode/releases
-2. Unpack the zip file and copy all files and directories into location where you have an access. We will use `c:\qore` in this example
+2. Unpack the qore-0.9.0-git.zip file and copy all files and directories into location where you have an access. We will use `c:\qore` in this example
 3. Open Settings in Visual Code editor and find `Qore: Executable` (Path to the Qore language interpreter (inluding the binary). Keep it empty to use system PATH one). Then enter a Qore binary location into the input line. It will be `c:\qore\bin\qore.exe` in our example. If you write the settings directly into `settings.json` file, then do not forget escaping - the location should then look similar to this: `c:\\qore\\bin\\qore.exe`.
 4. Restart Visual Code. All should work now.
 
