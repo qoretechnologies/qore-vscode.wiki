@@ -1,4 +1,4 @@
-This extension requires a Qore Language interpret (and some of additional modules) installed in your system to be fully functional. The steps required for it are described below for each operating system.
+This extension requires a Qore Language interpreter (and some additional modules) to be installed in your system to be fully functional. The steps required for it are described below for each operating system.
 
 The presence of Qore is not mandatory if you disable the `Qore: Use QLS` option in vscode Settings. In this case the functionality of this plugin will be limited.
 
